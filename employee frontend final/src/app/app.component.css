@@ -1,28 +1,16 @@
-.nav-item{color:white;
-    margin-left: 2.5rem ;
-    font-size: 1rem;
-    
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
 }
 
-
-
-.navbar{
-    color: white;
-    
-    background-color: black;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    font-size: 3rem;
+.nav-link {
+  font-size: 16px;
+  margin-right: 10px;
 }
 
-
-.logout-option {
-    display: none;
+.nav-link:hover {
+  color: #ffc107 !important;
 }
 
-.nav-item:hover .logout-option {
-    /* display: inline; */
-
-    display: block;
+.navbar-brand {
+  font-size: 22px;
 }

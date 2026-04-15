@@ -10,14 +10,17 @@ import { AdminLoginComponent } from './admin-login/admin-login.component';
   
 
 const routes: Routes = [
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
 
-  {path:"show-all-employees",component: EmployeeListComponent},
-  {path:"add-employee", component: AddEmployeeComponent},
-  {path:'', redirectTo: "home", pathMatch:"full"},
-  {path:'updating-by-id/:id',component:UpdateEmployeeComponent},
-  {path:'details-of-employee/:id',component:ShowDetailsComponent},
-  {path:'home',component:HomeComponent},
-  {path:'login',component:AdminLoginComponent}
+  { path: 'home', component: HomeComponent },
+  { path: 'login', component: AdminLoginComponent },
+
+  { path: 'show-all-employees', component: EmployeeListComponent },
+  { path: 'add-employee', component: AddEmployeeComponent },
+  { path: 'updating-by-id/:id', component: UpdateEmployeeComponent },
+  { path: 'details-of-employee/:id', component: ShowDetailsComponent },
+
+  { path: '**', redirectTo: 'home' } // 🔥 fallback
 ];
 
 @NgModule({

@@ -2,9 +2,19 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  templateUrl: './app.component.html'
 })
 export class AppComponent {
-  title = 'frontend';
+
+  isLoggedIn: boolean = false;
+
+  ngOnInit() {
+    this.isLoggedIn = localStorage.getItem('login') === 'true';
+  }
+
+  logout() {
+    localStorage.removeItem('login');
+    this.isLoggedIn = false;
+    alert("Logged out!");
+  }
 }
